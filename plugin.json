@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "red-team",
+  "version": "1.3.1",
+  "description": "Auditoría de calidad de código, repositorios y documentos con revisión por lentes, verificación de hallazgos e informe priorizado.",
+  "author": {
+    "name": "Desarrollo L4e"
+  },
+  "keywords": ["red-team", "revision", "calidad", "auditoria", "code-review", "spanish"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Red Team",
+        "shortDescription": "Auditoría de calidad",
+        "longDescription": "Revisa código, repositorios y documentos desde varias perspectivas. Verifica cada hallazgo y genera un informe con evidencias, arreglos y límites de cobertura.",
+        "developerName": "Desarrollo L4e",
+        "category": "Developer Tools",
+        "capabilities": ["Read", "Write"]
+      }
+    }
+  }
+}

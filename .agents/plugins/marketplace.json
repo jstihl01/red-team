@@ -1,0 +1,20 @@
+{
+  "name": "red-team-local",
+  "interface": {
+    "displayName": "Red Team Local"
+  },
+  "plugins": [
+    {
+      "name": "red-team",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

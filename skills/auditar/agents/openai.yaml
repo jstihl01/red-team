@@ -1,0 +1,4 @@
+interface:
+  display_name: "Auditar con Red Team"
+  short_description: "Revisa código y documentos con evidencias"
+  default_prompt: "$red-team:auditar README.md rapido sin-escaneres"
